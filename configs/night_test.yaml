@@ -1,0 +1,11 @@
+path: dataset
+
+train: images/train
+val: images/test_night
+
+names:
+  0: car
+  1: bus
+  2: truck
+  3: motorcycle
+  4: bicycle
